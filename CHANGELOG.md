@@ -4,6 +4,12 @@
 
 - Add `Documents.Document.Create`
 
+## master (2026-12-08)
+
+- `TenancyApplication.Dossier.Selected`: applicants with `personType` `legal_person` (`nameSuffix2`, `uidNumber`, `vatNumber`, `contacts`); document `contactData`, `paymentDetails` and the full address
+- `TenancyApplication.Dossier.Selected`: new optional fields `dossierUrl` and `securityDepositTypeCode`
+- Add `TenancyApplication.Dossier.Discarded`
+
 ## master (2026-10-27)
 
 Document `Invoicing.EnergyData.Create`, `Invoicing.EnergyData.CreateAccepted` and `Invoicing.EnergyData.CreateRejected`
