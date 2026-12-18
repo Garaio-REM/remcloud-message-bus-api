@@ -18,4 +18,4 @@ source_app_id | string | <source_app_id> | headers: { source_app_id: 'yarowa' } 
 
 ## Echo Headers
 
-Headers starting with 'echo-' are are copied verbatim into the accepted or rejected message.
+Headers starting with 'echo-' are copied verbatim into the reply (`Accepted` / `Rejected`); events, also [targeted events](result_messages.md#message-kinds), carry no `echo-*` headers.
