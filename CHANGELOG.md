@@ -3,6 +3,9 @@
 ## unreleased (planned for v1.24)
 
 - Add `Documents.Document.Create`
+- Add `TenancyApplication.Dossier.SelectedAccepted` (`dossierId`, `unitReference`) and `TenancyApplication.Dossier.SelectedRejected` (`unitReference` not a single string or unknown, no processable applicant)
+- `TenancyApplication.Dossier.Discarded` is now a targeted event, sent only to the sender of `TenancyApplication.Dossier.Selected`; no longer broadcast with tags
+- Document the message kinds (broadcast event, targeted event, reply) in result_messages.md
 
 ## master (2026-12-08)
 
